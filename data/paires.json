@@ -4,274 +4,380 @@
     {
       "id": "animaux", "nom": "Animaux", "emoji": "🐾",
       "paires": [
-        ["Chat", "Chien"], ["Lion", "Tigre"], ["Loup", "Renard"], ["Cheval", "Âne"], ["Vache", "Chèvre"],
-        ["Mouton", "Lama"], ["Lapin", "Lièvre"], ["Souris", "Hamster"], ["Aigle", "Faucon"], ["Pingouin", "Manchot"],
-        ["Dauphin", "Baleine"], ["Requin", "Orque"], ["Crocodile", "Lézard"], ["Grenouille", "Crapaud"], ["Abeille", "Guêpe"],
-        ["Papillon", "Libellule"], ["Fourmi", "Termite"], ["Escargot", "Limace"], ["Hibou", "Chouette"], ["Pigeon", "Corbeau"],
-        ["Poule", "Canard"], ["Ours", "Panda"], ["Girafe", "Zèbre"], ["Éléphant", "Rhinocéros"], ["Singe", "Gorille"],
-        ["Kangourou", "Koala"], ["Serpent", "Ver de terre"], ["Phoque", "Morse"], ["Araignée", "Scorpion"], ["Moustique", "Mouche"],
-        ["Écureuil", "Castor"], ["Perroquet", "Toucan"], ["Chameau", "Dromadaire"], ["Poisson rouge", "Tortue"], ["Cochon", "Sanglier"],
-        ["Méduse", "Pieuvre"], ["Flamant rose", "Cigogne"], ["Coccinelle", "Luciole"], ["Guépard", "Léopard"], ["Hippopotame", "Rhinocéros"],
-        ["Cygne", "Oie"], ["Chauve-souris", "Hibou"], ["Hérisson", "Porc-épic"], ["Crabe", "Homard"], ["Paon", "Dinde"]
+        ["Chat", "Chien"], ["Lion", "Tigre"], ["Loup", "Renard"], ["Cheval", "Âne"], ["Mouton", "Lama"],
+        ["Lapin", "Lièvre"], ["Aigle", "Faucon"], ["Pingouin", "Manchot"], ["Dauphin", "Baleine"], ["Requin", "Orque"],
+        ["Crocodile", "Alligator"], ["Grenouille", "Crapaud"], ["Abeille", "Guêpe"], ["Papillon", "Libellule"], ["Escargot", "Limace"],
+        ["Hibou", "Chouette"], ["Pigeon", "Mouette"], ["Ours", "Panda"], ["Éléphant", "Mammouth"], ["Hippopotame", "Rhinocéros"],
+        ["Kangourou", "Koala"], ["Phoque", "Morse"], ["Araignée", "Scorpion"], ["Moustique", "Mouche"], ["Écureuil", "Castor"],
+        ["Perroquet", "Toucan"], ["Chameau", "Dromadaire"], ["Poisson rouge", "Hamster"], ["Cochon", "Sanglier"], ["Méduse", "Pieuvre"],
+        ["Flamant rose", "Cigogne"], ["Guépard", "Léopard"], ["Cygne", "Oie"], ["Chauve-souris", "Hibou"], ["Hérisson", "Porc-épic"],
+        ["Crabe", "Homard"], ["Lama", "Alpaga"], ["Paresseux", "Koala"], ["Hyène", "Chacal"], ["Pou", "Puce"],
+        ["Loup", "Husky"], ["Cheval", "Zèbre"], ["Fourmi", "Abeille"], ["Poussin", "Caneton"], ["Gorille", "Orang-outan"]
       ]
     },
     {
       "id": "nourriture", "nom": "À table", "emoji": "🍕",
       "paires": [
         ["Pizza", "Burger"], ["Pâtes", "Riz"], ["Crêpe", "Gaufre"], ["Croissant", "Pain au chocolat"], ["Sushi", "Ramen"],
-        ["Frites", "Chips"], ["Raclette", "Fondue"], ["Lasagnes", "Gratin"], ["Hot-dog", "Sandwich"], ["Tacos", "Kebab"],
-        ["Omelette", "Œuf au plat"], ["Soupe", "Purée"], ["Quiche", "Pizza"], ["Steak", "Côtelette"], ["Poulet rôti", "Dinde de Noël"],
-        ["Saucisson", "Jambon"], ["Camembert", "Brie"], ["Beurre", "Margarine"], ["Yaourt", "Fromage blanc"], ["Ketchup", "Mayonnaise"],
-        ["Moutarde", "Wasabi"], ["Sel", "Poivre"], ["Sucre", "Miel"], ["Confiture", "Pâte à tartiner"], ["Chocolat", "Caramel"],
-        ["Glace", "Sorbet"], ["Gâteau", "Muffin"], ["Cookie", "Brownie"], ["Bonbon", "Chewing-gum"], ["Pop-corn", "Barbe à papa"],
-        ["Croque-monsieur", "Panini"], ["Couscous", "Paella"], ["Bœuf bourguignon", "Pot-au-feu"], ["Macaron", "Meringue"], ["Éclair", "Religieuse"],
-        ["Céréales", "Tartine"], ["Baguette", "Brioche"], ["Cornichon", "Olive"], ["Spaghetti", "Tagliatelles"], ["Nuggets", "Bâtonnets de poisson"],
-        ["Mousse au chocolat", "Crème brûlée"], ["Tarte aux pommes", "Clafoutis"], ["Pancake", "Pain perdu"], ["Sucette", "Sucre d'orge"], ["Galette des rois", "Bûche de Noël"]
+        ["Frites", "Chips"], ["Raclette", "Fondue"], ["Lasagnes", "Gratin"], ["Tacos", "Kebab"], ["Omelette", "Œuf au plat"],
+        ["Poulet rôti", "Dinde de Noël"], ["Saucisson", "Jambon"], ["Camembert", "Brie"], ["Ketchup", "Mayonnaise"], ["Moutarde", "Wasabi"],
+        ["Sel", "Poivre"], ["Confiture", "Pâte à tartiner"], ["Chocolat", "Caramel"], ["Glace", "Sorbet"], ["Muffin", "Cupcake"],
+        ["Cookie", "Brownie"], ["Bonbon", "Chewing-gum"], ["Pop-corn", "Barbe à papa"], ["Croque-monsieur", "Panini"], ["Couscous", "Paella"],
+        ["Bœuf bourguignon", "Pot-au-feu"], ["Macaron", "Meringue"], ["Éclair", "Religieuse"], ["Cornichon", "Olive"], ["Nuggets", "Bâtonnets de poisson"],
+        ["Mousse au chocolat", "Crème brûlée"], ["Tarte aux pommes", "Clafoutis"], ["Pancake", "Pain perdu"], ["Galette des rois", "Bûche de Noël"], ["Tiramisu", "Panna cotta"],
+        ["Burrito", "Fajitas"], ["Bagel", "Donut"], ["Churros", "Beignet"], ["Cassoulet", "Choucroute"], ["Quiche lorraine", "Tarte flambée"],
+        ["Hachis parmentier", "Lasagnes"], ["Poke bowl", "Salade César"], ["Naan", "Pita"], ["Nems", "Raviolis chinois"], ["Fish and chips", "Moules-frites"]
       ]
     },
     {
       "id": "boissons", "nom": "Boissons", "emoji": "🥤",
       "paires": [
-        ["Café", "Thé"], ["Jus d'orange", "Jus de pomme"], ["Soda", "Limonade"], ["Eau plate", "Eau gazeuse"], ["Lait", "Chocolat chaud"],
-        ["Smoothie", "Milkshake"], ["Sirop", "Jus de fruits"], ["Tisane", "Thé glacé"], ["Expresso", "Cappuccino"], ["Diabolo menthe", "Grenadine"],
-        ["Lait fraise", "Yop"], ["Soupe", "Bouillon"], ["Eau de coco", "Jus d'ananas"], ["Citronnade", "Orangeade"], ["Biberon", "Gourde"]
+        ["Café", "Thé"], ["Soda", "Limonade"], ["Smoothie", "Milkshake"], ["Expresso", "Cappuccino"], ["Diabolo menthe", "Grenadine"],
+        ["Red Bull", "Monster"], ["Ice Tea", "Oasis"], ["Orangina", "Fanta"], ["Bière", "Cidre"], ["Mojito", "Piña colada"],
+        ["Champagne", "Crémant"], ["Bubble tea", "Thé glacé"], ["Chocolat chaud", "Café au lait"], ["Kombucha", "Kéfir"], ["Vin chaud", "Sangria"]
       ]
     },
     {
       "id": "fruits", "nom": "Fruits et légumes", "emoji": "🍓",
       "paires": [
-        ["Pomme", "Poire"], ["Orange", "Mandarine"], ["Citron", "Pamplemousse"], ["Fraise", "Framboise"], ["Cerise", "Prune"],
-        ["Banane", "Mangue"], ["Pêche", "Abricot"], ["Melon", "Pastèque"], ["Raisin", "Myrtille"], ["Kiwi", "Fruit de la passion"],
-        ["Noix de coco", "Ananas"], ["Carotte", "Navet"], ["Pomme de terre", "Patate douce"], ["Tomate", "Poivron"], ["Concombre", "Courgette"],
-        ["Salade", "Épinards"], ["Brocoli", "Chou-fleur"], ["Oignon", "Ail"], ["Petits pois", "Haricots verts"], ["Champignon", "Truffe"],
-        ["Citrouille", "Butternut"], ["Radis", "Betterave"], ["Maïs", "Blé"], ["Noisette", "Amande"], ["Cacahuète", "Pistache"],
-        ["Châtaigne", "Marron"], ["Figue", "Datte"], ["Asperge", "Poireau"], ["Céleri", "Fenouil"], ["Grenade", "Litchi"],
-        ["Aubergine", "Avocat"], ["Mûre", "Cassis"], ["Clémentine", "Kumquat"], ["Noix", "Noisette"], ["Chou", "Chou de Bruxelles"]
+        ["Pomme", "Poire"], ["Orange", "Mandarine"], ["Citron", "Pamplemousse"], ["Fraise", "Framboise"], ["Cerise", "Tomate cerise"],
+        ["Pêche", "Abricot"], ["Melon", "Pastèque"], ["Kiwi", "Fruit de la passion"], ["Noix de coco", "Ananas"], ["Pomme de terre", "Patate douce"],
+        ["Tomate", "Poivron"], ["Concombre", "Courgette"], ["Brocoli", "Chou-fleur"], ["Oignon", "Ail"], ["Petits pois", "Haricots verts"],
+        ["Champignon", "Truffe"], ["Citrouille", "Potiron"], ["Cacahuète", "Pistache"], ["Châtaigne", "Marron"], ["Figue", "Datte"],
+        ["Banane", "Plantain"], ["Tomate", "Fraise"], ["Citron", "Citron vert"], ["Myrtille", "Cassis"], ["Clémentine", "Mandarine"],
+        ["Courgette", "Aubergine"], ["Avocat", "Mangue"], ["Pastèque", "Concombre"]
       ]
     },
     {
       "id": "maison", "nom": "Maison", "emoji": "🏠",
       "paires": [
-        ["Lit", "Canapé"], ["Chaise", "Tabouret"], ["Table", "Bureau"], ["Lampe", "Bougie"], ["Miroir", "Fenêtre"],
-        ["Porte", "Portail"], ["Clé", "Cadenas"], ["Oreiller", "Coussin"], ["Couette", "Couverture"], ["Rideau", "Volet"],
-        ["Tapis", "Paillasson"], ["Douche", "Baignoire"], ["Brosse à dents", "Dentifrice"], ["Savon", "Shampoing"], ["Serviette", "Peignoir"],
-        ["Peigne", "Brosse à cheveux"], ["Armoire", "Commode"], ["Étagère", "Bibliothèque"], ["Horloge", "Réveil"], ["Aspirateur", "Balai"],
-        ["Lave-linge", "Lave-vaisselle"], ["Radiateur", "Cheminée"], ["Escalier", "Ascenseur"], ["Grenier", "Cave"], ["Garage", "Abri de jardin"],
-        ["Balcon", "Terrasse"], ["Parapluie", "Parasol"], ["Poubelle", "Panier à linge"], ["Sonnette", "Interphone"], ["Toilettes", "Lavabo"],
-        ["Ampoule", "Lampe torche"], ["Vase", "Pot de fleurs"], ["Sèche-cheveux", "Fer à repasser"], ["Boîte aux lettres", "Niche"], ["Hamac", "Transat"],
-        ["Ventilateur", "Climatiseur"], ["Lit superposé", "Mezzanine"], ["Piscine gonflable", "Jacuzzi"], ["Chandelier", "Lustre"], ["Cintre", "Porte-manteau"]
+        ["Lit", "Canapé"], ["Chaise", "Tabouret"], ["Lampe", "Bougie"], ["Miroir", "Fenêtre"], ["Oreiller", "Coussin"],
+        ["Rideau", "Volet"], ["Tapis", "Paillasson"], ["Douche", "Baignoire"], ["Savon", "Shampoing"], ["Serviette", "Peignoir"],
+        ["Horloge", "Réveil"], ["Aspirateur", "Balai"], ["Lave-linge", "Lave-vaisselle"], ["Radiateur", "Cheminée"], ["Escalier", "Ascenseur"],
+        ["Grenier", "Cave"], ["Balcon", "Terrasse"], ["Parapluie", "Parasol"], ["Sèche-cheveux", "Fer à repasser"], ["Hamac", "Transat"],
+        ["Ventilateur", "Climatiseur"], ["Lit superposé", "Mezzanine"], ["Piscine gonflable", "Jacuzzi"], ["Sauna", "Hammam"], ["Dressing", "Placard"],
+        ["Studio", "Colocation"], ["Matelas gonflable", "Canapé-lit"], ["Plaid", "Couette"]
       ]
     },
     {
       "id": "cuisine", "nom": "Cuisine", "emoji": "🍳",
       "paires": [
-        ["Fourchette", "Cuillère"], ["Couteau", "Ciseaux"], ["Casserole", "Poêle"], ["Assiette", "Bol"], ["Verre", "Tasse"],
-        ["Four", "Micro-ondes"], ["Frigo", "Congélateur"], ["Grille-pain", "Gaufrier"], ["Mixeur", "Fouet"], ["Bouilloire", "Cafetière"],
-        ["Passoire", "Entonnoir"], ["Louche", "Spatule"], ["Tire-bouchon", "Décapsuleur"], ["Plateau", "Planche à découper"], ["Nappe", "Set de table"],
-        ["Paille", "Gobelet"], ["Barbecue", "Plancha"], ["Cocotte-minute", "Wok"], ["Tablier", "Toque"], ["Baguettes chinoises", "Cure-dents"],
-        ["Moule à gâteau", "Rouleau à pâtisserie"], ["Saladier", "Plat à gratin"], ["Thermos", "Bouteille"], ["Râpe", "Éplucheur"], ["Balance", "Verre doseur"]
+        ["Fourchette", "Cuillère"], ["Couteau", "Ciseaux"], ["Casserole", "Poêle"], ["Four", "Micro-ondes"], ["Frigo", "Congélateur"],
+        ["Mixeur", "Fouet"], ["Bouilloire", "Cafetière"], ["Passoire", "Entonnoir"], ["Tire-bouchon", "Décapsuleur"], ["Barbecue", "Plancha"],
+        ["Baguettes chinoises", "Cure-dents"], ["Airfryer", "Friteuse"], ["Nespresso", "Cafetière italienne"], ["Tupperware", "Lunch box"], ["Thermomix", "Robot pâtissier"],
+        ["Appareil à raclette", "Appareil à fondue"], ["Cocotte-minute", "Mijoteuse"], ["Gaufrier", "Crêpière"]
       ]
     },
     {
       "id": "metiers", "nom": "Métiers", "emoji": "👩‍🚒",
       "paires": [
-        ["Médecin", "Infirmier"], ["Policier", "Gendarme"], ["Pompier", "Secouriste"], ["Boulanger", "Pâtissier"], ["Cuisinier", "Serveur"],
-        ["Professeur", "Surveillant"], ["Pilote", "Hôtesse de l'air"], ["Astronaute", "Astronome"], ["Avocat", "Juge"], ["Plombier", "Électricien"],
-        ["Maçon", "Charpentier"], ["Coiffeur", "Barbier"], ["Facteur", "Livreur"], ["Agriculteur", "Jardinier"], ["Vétérinaire", "Soigneur de zoo"],
-        ["Dentiste", "Pharmacien"], ["Boucher", "Poissonnier"], ["Acteur", "Humoriste"], ["Journaliste", "Écrivain"], ["Photographe", "Peintre"],
-        ["Architecte", "Ingénieur"], ["Caissier", "Vendeur"], ["Chauffeur de taxi", "Chauffeur de bus"], ["Soldat", "Garde du corps"], ["Clown", "Magicien"],
-        ["Détective", "Espion"], ["Banquier", "Comptable"], ["Bibliothécaire", "Libraire"], ["Arbitre", "Entraîneur"], ["Sage-femme", "Pédiatre"],
-        ["Youtubeur", "Streamer"], ["Président", "Maire"], ["Fleuriste", "Paysagiste"], ["Mécanicien", "Garagiste"], ["Scientifique", "Inventeur"],
-        ["Archéologue", "Paléontologue"], ["Capitaine", "Matelot"], ["Maître-nageur", "Moniteur de ski"], ["Chirurgien", "Dentiste"], ["Couturier", "Cordonnier"]
+        ["Médecin", "Infirmier"], ["Policier", "Gendarme"], ["Boulanger", "Pâtissier"], ["Professeur", "Surveillant"], ["Pilote", "Hôtesse de l'air"],
+        ["Astronaute", "Astronome"], ["Avocat", "Juge"], ["Plombier", "Électricien"], ["Coiffeur", "Barbier"], ["Facteur", "Livreur"],
+        ["Agriculteur", "Jardinier"], ["Vétérinaire", "Soigneur de zoo"], ["Boucher", "Poissonnier"], ["Acteur", "Humoriste"], ["Journaliste", "Écrivain"],
+        ["Architecte", "Ingénieur"], ["Chauffeur Uber", "Chauffeur de taxi"], ["Clown", "Magicien"], ["Détective", "Espion"], ["Arbitre", "Entraîneur"],
+        ["Youtubeur", "Streamer"], ["Président", "Maire"], ["Archéologue", "Paléontologue"], ["Maître-nageur", "Moniteur de ski"], ["Psychologue", "Coach de vie"],
+        ["Tatoueur", "Graffeur"], ["Influenceur", "Mannequin"], ["Barman", "DJ"], ["Prof de yoga", "Coach sportif"], ["Cascadeur", "Pilote de course"],
+        ["Agent secret", "Garde du corps"], ["Pompier", "Policier"]
       ]
     },
     {
       "id": "sports", "nom": "Sports", "emoji": "⚽",
       "paires": [
-        ["Football", "Rugby"], ["Tennis", "Badminton"], ["Basket", "Handball"], ["Natation", "Plongée"], ["Ski", "Snowboard"],
-        ["Judo", "Karaté"], ["Boxe", "Lutte"], ["Golf", "Mini-golf"], ["Ping-pong", "Squash"], ["Volley", "Water-polo"],
-        ["Patin à glace", "Roller"], ["Surf", "Skateboard"], ["Escalade", "Randonnée"], ["Équitation", "Rodéo"], ["Bowling", "Pétanque"],
-        ["Escrime", "Tir à l'arc"], ["Gymnastique", "Danse"], ["Yoga", "Pilates"], ["Formule 1", "Rallye"], ["Marathon", "Triathlon"],
-        ["Hockey sur glace", "Curling"], ["Baseball", "Cricket"], ["Musculation", "Crossfit"], ["Pêche", "Chasse"], ["Canoë", "Aviron"],
-        ["Parachute", "Parapente"], ["Fléchettes", "Billard"], ["Saut en longueur", "Saut en hauteur"], ["Sumo", "Catch"], ["Jeux olympiques", "Coupe du monde"],
-        ["Planche à voile", "Kitesurf"], ["Course à pied", "Marche nordique"], ["Trampoline", "Gymnastique"], ["Ballon", "Raquette"], ["Médaille d'or", "Trophée"],
-        ["But", "Panier"], ["Gardien", "Défenseur"], ["Sifflet", "Carton rouge"], ["Tour de France", "Paris-Roubaix"], ["Bobsleigh", "Luge"]
+        ["Football", "Rugby"], ["Tennis", "Badminton"], ["Basket", "Handball"], ["Ski", "Snowboard"], ["Judo", "Karaté"],
+        ["Boxe", "MMA"], ["Padel", "Squash"], ["Patin à glace", "Roller"], ["Surf", "Skateboard"], ["Escalade", "Accrobranche"],
+        ["Bowling", "Pétanque"], ["Yoga", "Pilates"], ["Formule 1", "Rallye"], ["Marathon", "Triathlon"], ["Hockey sur glace", "Curling"],
+        ["Baseball", "Cricket"], ["Musculation", "Crossfit"], ["Pêche", "Chasse"], ["Parachute", "Parapente"], ["Fléchettes", "Billard"],
+        ["Sumo", "Catch"], ["Jeux olympiques", "Coupe du monde"], ["Planche à voile", "Kitesurf"], ["Tour de France", "Roland-Garros"], ["Bobsleigh", "Luge"],
+        ["Rugby", "Football américain"], ["PSG", "OM"], ["Real Madrid", "FC Barcelone"], ["Messi", "Cristiano Ronaldo"], ["Roland-Garros", "Wimbledon"],
+        ["Zumba", "Aérobic"], ["Ski de fond", "Biathlon"], ["Ligue des champions", "Coupe de France"], ["NBA", "Harlem Globetrotters"], ["Saut à l'élastique", "Saut en parachute"]
       ]
     },
     {
       "id": "transports", "nom": "Transports", "emoji": "🚗",
       "paires": [
-        ["Voiture", "Camion"], ["Bus", "Tramway"], ["Train", "Métro"], ["Avion", "Hélicoptère"], ["Bateau", "Sous-marin"],
-        ["Vélo", "Trottinette"], ["Moto", "Scooter"], ["Fusée", "Soucoupe volante"], ["Montgolfière", "Dirigeable"], ["Taxi", "Limousine"],
-        ["Ambulance", "Camion de pompiers"], ["Tracteur", "Moissonneuse"], ["Paquebot", "Voilier"], ["Kayak", "Pédalo"], ["Téléphérique", "Télésiège"],
-        ["Char d'assaut", "Bulldozer"], ["Calèche", "Carrosse"], ["Jet-ski", "Hors-bord"], ["Camping-car", "Caravane"], ["Planeur", "Deltaplane"],
-        ["Draisienne", "Tricycle"], ["Tandem", "Vélo électrique"], ["Traîneau", "Luge"], ["Grue", "Pelleteuse"], ["Radeau", "Barque"],
-        ["Poussette", "Landau"], ["Ferry", "Péniche"], ["Train fantôme", "Wagonnet"], ["Autoroute", "Route nationale"], ["Feu rouge", "Panneau stop"]
+        ["Bus", "Tramway"], ["Train", "Métro"], ["Avion", "Hélicoptère"], ["Vélo", "Trottinette"], ["Moto", "Scooter"],
+        ["Fusée", "Soucoupe volante"], ["Montgolfière", "Dirigeable"], ["Taxi", "Limousine"], ["Ambulance", "Camion de pompiers"], ["Kayak", "Pédalo"],
+        ["Téléphérique", "Télésiège"], ["Calèche", "Carrosse"], ["Camping-car", "Caravane"], ["TGV", "Avion"], ["Trottinette électrique", "Hoverboard"],
+        ["Yacht", "Paquebot"], ["Batmobile", "DeLorean"], ["Poudlard Express", "Orient-Express"], ["Croisière", "Road trip"], ["Sous-marin", "Bathyscaphe"],
+        ["Covoiturage", "Auto-stop"], ["Gondole", "Bateau-mouche"]
       ]
     },
     {
       "id": "lieux", "nom": "Lieux", "emoji": "🏰",
       "paires": [
-        ["Plage", "Piscine"], ["Montagne", "Volcan"], ["Forêt", "Jungle"], ["Désert", "Savane"], ["Hôpital", "Pharmacie"],
-        ["École", "Université"], ["Cinéma", "Théâtre"], ["Musée", "Château"], ["Restaurant", "Cantine"], ["Supermarché", "Marché"],
-        ["Boulangerie", "Épicerie"], ["Gare", "Aéroport"], ["Prison", "Commissariat"], ["Palais", "Manoir"], ["Zoo", "Aquarium"],
-        ["Parc d'attractions", "Fête foraine"], ["Cirque", "Spectacle de marionnettes"], ["Stade", "Gymnase"], ["Mairie", "Bureau de poste"], ["Hôtel", "Camping"],
-        ["Île", "Oasis"], ["Lac", "Rivière"], ["Grotte", "Tunnel"], ["Ferme", "Ranch"], ["Phare", "Moulin"],
-        ["Discothèque", "Salle de concert"], ["Village", "Ville"], ["Cabane", "Tente"], ["Igloo", "Chalet"], ["Gratte-ciel", "Tour de contrôle"],
-        ["Port", "Marina"], ["Bibliothèque", "Librairie"], ["Parc", "Jardin"], ["Laverie", "Pressing"], ["Station-service", "Parking"],
-        ["Patinoire", "Piste de ski"], ["Salle de classe", "Amphithéâtre"], ["Pont", "Barrage"], ["Labyrinthe", "Escape game"], ["Vestiaire", "Cabine d'essayage"]
+        ["Plage", "Piscine"], ["Forêt", "Jungle"], ["Cinéma", "Théâtre"], ["Restaurant", "Cantine"], ["Supermarché", "Marché"],
+        ["Gare", "Aéroport"], ["Prison", "Commissariat"], ["Zoo", "Aquarium"], ["Parc d'attractions", "Fête foraine"], ["Hôtel", "Camping"],
+        ["Île", "Oasis"], ["Discothèque", "Salle de concert"], ["Cabane", "Tente"], ["Igloo", "Chalet"], ["Bibliothèque", "Librairie"],
+        ["Labyrinthe", "Escape game"], ["Vestiaire", "Cabine d'essayage"], ["Laser game", "Paintball"], ["Hôtel", "Airbnb"], ["Château fort", "Palais"],
+        ["Bowling", "Karaoké"], ["Parc aquatique", "Plage"], ["Salle de sport", "Spa"], ["Tribunal", "Commissariat"], ["Maison hantée", "Train fantôme"],
+        ["Fast-food", "Food truck"], ["Grotte", "Mine"], ["Village vacances", "Camping"]
       ]
     },
     {
       "id": "nature", "nom": "Nature et météo", "emoji": "🌈",
       "paires": [
-        ["Soleil", "Lune"], ["Étoile", "Planète"], ["Pluie", "Neige"], ["Orage", "Tempête"], ["Arc-en-ciel", "Aurore boréale"],
-        ["Nuage", "Brouillard"], ["Vent", "Tornade"], ["Mer", "Océan"], ["Arbre", "Buisson"], ["Rose", "Tulipe"],
-        ["Tournesol", "Marguerite"], ["Cactus", "Palmier"], ["Sapin", "Chêne"], ["Feuille", "Pétale"], ["Herbe", "Mousse"],
-        ["Sable", "Terre"], ["Caillou", "Rocher"], ["Glaçon", "Flocon"], ["Volcan", "Geyser"], ["Cascade", "Fontaine"],
-        ["Éclair", "Tonnerre"], ["Lever de soleil", "Coucher de soleil"], ["Printemps", "Automne"], ["Été", "Hiver"], ["Marée", "Vague"],
-        ["Comète", "Météorite"], ["Grêle", "Verglas"], ["Canicule", "Sécheresse"], ["Tremblement de terre", "Tsunami"], ["Coquillage", "Étoile de mer"],
-        ["Champignon", "Mousse"], ["Gland", "Pomme de pin"], ["Trèfle", "Pissenlit"], ["Bambou", "Roseau"], ["Lave", "Magma"]
+        ["Soleil", "Lune"], ["Étoile", "Planète"], ["Pluie", "Neige"], ["Arc-en-ciel", "Aurore boréale"], ["Nuage", "Brouillard"],
+        ["Mer", "Océan"], ["Rose", "Tulipe"], ["Cactus", "Palmier"], ["Glaçon", "Flocon"], ["Volcan", "Geyser"],
+        ["Cascade", "Fontaine"], ["Éclair", "Tonnerre"], ["Lever de soleil", "Coucher de soleil"], ["Printemps", "Automne"], ["Comète", "Météorite"],
+        ["Tremblement de terre", "Tsunami"], ["Gland", "Pomme de pin"], ["Ouragan", "Tornade"], ["Iceberg", "Glacier"], ["Dune", "Falaise"],
+        ["Lagune", "Lac"], ["Avalanche", "Glissement de terrain"], ["Grêle", "Neige"], ["Marée haute", "Marée basse"]
       ]
     },
     {
       "id": "vetements", "nom": "Vêtements", "emoji": "👕",
       "paires": [
-        ["Pull", "Sweat"], ["T-shirt", "Chemise"], ["Jean", "Short"], ["Robe", "Jupe"], ["Chaussettes", "Collants"],
-        ["Baskets", "Tongs"], ["Bottes", "Pantoufles"], ["Casquette", "Bonnet"], ["Chapeau", "Béret"], ["Écharpe", "Cravate"],
-        ["Gants", "Moufles"], ["Manteau", "Doudoune"], ["Pyjama", "Survêtement"], ["Maillot de bain", "Combinaison de plongée"], ["Montre", "Bracelet"],
-        ["Collier", "Boucles d'oreilles"], ["Lunettes", "Lunettes de soleil"], ["Ceinture", "Bretelles"], ["Sac à dos", "Valise"], ["Sac à main", "Portefeuille"],
-        ["Parfum", "Déodorant"], ["Rouge à lèvres", "Vernis à ongles"], ["Couronne", "Diadème"], ["Cape", "Poncho"], ["Costume", "Smoking"],
-        ["Uniforme", "Déguisement"], ["Imperméable", "Blouson"], ["Nœud papillon", "Cravate"], ["Talons", "Ballerines"], ["Bague", "Alliance"],
-        ["Gilet", "Veste"], ["Salopette", "Combinaison"], ["Bavoir", "Tablier"], ["Chaussons", "Sabots"], ["Masque", "Cagoule"]
+        ["Pull", "Sweat"], ["T-shirt", "Chemise"], ["Jean", "Jogging"], ["Robe", "Jupe"], ["Chaussettes", "Collants"],
+        ["Baskets", "Crocs"], ["Casquette", "Bonnet"], ["Chapeau", "Béret"], ["Gants", "Moufles"], ["Manteau", "Doudoune"],
+        ["Pyjama", "Survêtement"], ["Montre", "Bracelet"], ["Ceinture", "Bretelles"], ["Sac à dos", "Valise"], ["Parfum", "Déodorant"],
+        ["Rouge à lèvres", "Vernis à ongles"], ["Couronne", "Diadème"], ["Cape", "Poncho"], ["Costume", "Smoking"], ["Uniforme", "Déguisement"],
+        ["Nœud papillon", "Cravate"], ["Talons", "Ballerines"], ["Bague", "Alliance"], ["Masque", "Cagoule"], ["Crop top", "Débardeur"],
+        ["Legging", "Collants"], ["Kimono", "Peignoir"], ["Bob", "Casquette"], ["Tongs", "Claquettes"], ["Bikini", "Maillot une pièce"]
       ]
     },
     {
       "id": "corps", "nom": "Corps et santé", "emoji": "🦷",
       "paires": [
-        ["Main", "Pied"], ["Bras", "Jambe"], ["Œil", "Oreille"], ["Nez", "Bouche"], ["Dent", "Langue"],
-        ["Cheveux", "Barbe"], ["Genou", "Coude"], ["Cœur", "Cerveau"], ["Os", "Muscle"], ["Ongle", "Doigt"],
-        ["Rhume", "Grippe"], ["Pansement", "Plâtre"], ["Pilule", "Sirop"], ["Seringue", "Thermomètre"], ["Béquilles", "Fauteuil roulant"],
-        ["Bâillement", "Éternuement"], ["Hoquet", "Toux"], ["Rire", "Sourire"], ["Sommeil", "Sieste"], ["Rêve", "Cauchemar"],
-        ["Larme", "Sueur"], ["Moustache", "Sourcils"], ["Bisou", "Câlin"], ["Ventre", "Dos"], ["Nombril", "Grain de beauté"],
-        ["Bosse", "Bleu"], ["Varicelle", "Rougeole"], ["Lunettes", "Lentilles"], ["Pouce", "Petit doigt"], ["Taches de rousseur", "Fossettes"]
+        ["Main", "Pied"], ["Cheveux", "Barbe"], ["Genou", "Coude"], ["Cœur", "Cerveau"], ["Rhume", "Grippe"],
+        ["Pansement", "Plâtre"], ["Pilule", "Sirop"], ["Bâillement", "Éternuement"], ["Hoquet", "Toux"], ["Rêve", "Cauchemar"],
+        ["Larme", "Sueur"], ["Bisou", "Câlin"], ["Nombril", "Grain de beauté"], ["Bosse", "Bleu"], ["Lunettes", "Lentilles"],
+        ["Taches de rousseur", "Fossettes"], ["Tatouage", "Piercing"], ["Insomnie", "Somnambulisme"], ["Migraine", "Gueule de bois"], ["Appareil dentaire", "Gouttière"],
+        ["Hypnose", "Méditation"], ["Botox", "Chirurgie esthétique"], ["Massage", "Kiné"]
       ]
     },
     {
       "id": "ecole", "nom": "École et bureau", "emoji": "✏️",
       "paires": [
-        ["Stylo", "Crayon"], ["Gomme", "Taille-crayon"], ["Cahier", "Classeur"], ["Règle", "Équerre"], ["Cartable", "Trousse"],
-        ["Colle", "Scotch"], ["Tableau noir", "Tableau blanc"], ["Feutre", "Surligneur"], ["Calculatrice", "Boulier"], ["Dictionnaire", "Encyclopédie"],
-        ["Récréation", "Pause déjeuner"], ["Devoirs", "Révisions"], ["Examen", "Concours"], ["Bulletin", "Diplôme"], ["Maths", "Physique"],
-        ["Histoire", "Géographie"], ["Anglais", "Espagnol"], ["Agrafeuse", "Trombone"], ["Post-it", "Bloc-notes"], ["Imprimante", "Photocopieuse"],
-        ["Compas", "Rapporteur"], ["Réunion", "Conférence"], ["Bac", "Brevet"], ["Craie", "Éponge"], ["Directeur", "Inspecteur"],
-        ["Dictée", "Rédaction"], ["Exposé", "Oral"], ["Cours de sport", "Cours de dessin"], ["Agenda", "Calendrier"], ["Punition", "Heure de colle"]
+        ["Stylo", "Crayon"], ["Cahier", "Classeur"], ["Colle", "Scotch"], ["Feutre", "Surligneur"], ["Dictionnaire", "Encyclopédie"],
+        ["Devoirs", "Révisions"], ["Maths", "Physique"], ["Histoire", "Géographie"], ["Anglais", "Espagnol"], ["Bac", "Brevet"],
+        ["Dictée", "Rédaction"], ["Exposé", "Oral"], ["Punition", "Heure de colle"], ["Erasmus", "Échange scolaire"], ["Zoom", "Teams"],
+        ["Excel", "PowerPoint"], ["Stage", "Alternance"], ["CPE", "Professeur principal"], ["Délégué de classe", "Président"], ["Parcoursup", "Bac"],
+        ["Télétravail", "Open space"], ["Antisèche", "Calculatrice programmable"], ["Conseil de classe", "Réunion parents-profs"], ["Cantine", "Self"]
       ]
     },
     {
       "id": "musique", "nom": "Musique et arts", "emoji": "🎸",
       "paires": [
-        ["Guitare", "Violon"], ["Piano", "Orgue"], ["Batterie", "Tambour"], ["Trompette", "Saxophone"], ["Flûte", "Clarinette"],
-        ["Ukulélé", "Banjo"], ["Accordéon", "Harmonica"], ["Chanteur", "Rappeur"], ["Concert", "Festival"], ["Opéra", "Comédie musicale"],
-        ["Rock", "Jazz"], ["Rap", "Reggae"], ["Disco", "Techno"], ["Valse", "Tango"], ["Ballet", "Claquettes"],
-        ["Peinture", "Dessin"], ["Sculpture", "Poterie"], ["Appareil photo", "Caméra"], ["Pinceau", "Rouleau"], ["Micro", "Haut-parleur"],
-        ["Casque audio", "Écouteurs"], ["Chorale", "Orchestre"], ["Chef d'orchestre", "DJ"], ["Karaoké", "Blind test"], ["Bande dessinée", "Manga"],
-        ["Roman", "Poème"], ["Graffiti", "Fresque"], ["Origami", "Collage"], ["Harpe", "Violoncelle"], ["Xylophone", "Triangle"],
-        ["Vinyle", "Cassette"], ["Chanson", "Berceuse"], ["Pochoir", "Tampon"], ["Aquarelle", "Gouache"], ["Breakdance", "Hip-hop"]
+        ["Guitare", "Violon"], ["Piano", "Synthétiseur"], ["Trompette", "Saxophone"], ["Flûte", "Clarinette"], ["Ukulélé", "Banjo"],
+        ["Accordéon", "Harmonica"], ["Concert", "Festival"], ["Opéra", "Comédie musicale"], ["Rock", "Metal"], ["Rap", "R'n'B"],
+        ["Disco", "Techno"], ["Valse", "Tango"], ["Appareil photo", "Caméra"], ["Casque audio", "Écouteurs"], ["Chorale", "Orchestre"],
+        ["Chef d'orchestre", "DJ"], ["Karaoké", "Blind test"], ["Bande dessinée", "Manga"], ["Vinyle", "Cassette"], ["La Joconde", "La Jeune Fille à la perle"],
+        ["Picasso", "Dalí"], ["Van Gogh", "Monet"], ["Banksy", "Invader"], ["Louvre", "Musée d'Orsay"], ["Spotify", "Deezer"],
+        ["Hymne national", "Générique de dessin animé"], ["Salsa", "Bachata"], ["Breakdance", "Danse classique"]
       ]
     },
     {
       "id": "fetes", "nom": "Fêtes", "emoji": "🎉",
       "paires": [
-        ["Noël", "Nouvel An"], ["Anniversaire", "Baptême"], ["Mariage", "Fiançailles"], ["Halloween", "Carnaval"], ["Œuf de Pâques", "Calendrier de l'Avent"],
-        ["Saint-Valentin", "Fête des mères"], ["Feu d'artifice", "Pétard"], ["Ballon de baudruche", "Guirlande"], ["Cadeau", "Surprise"], ["Gâteau d'anniversaire", "Pièce montée"],
-        ["Sapin de Noël", "Crèche"], ["Bal", "Boum"], ["Pique-nique", "Goûter"], ["Kermesse", "Brocante"], ["Colonie de vacances", "Classe verte"],
-        ["Chasse aux œufs", "Chasse au trésor"], ["Confettis", "Serpentins"], ["Défilé", "Manifestation"], ["Vacances", "Week-end"], ["Toast", "Discours"],
-        ["Chandeleur", "Mardi gras"], ["Soirée pyjama", "Soirée déguisée"], ["Piñata", "Pêche aux canards"], ["Bougie", "Lampion"], ["Faire-part", "Carte d'invitation"],
-        ["Fête de la musique", "14 Juillet"], ["Réveillon", "Brunch"], ["Lune de miel", "Voyage scolaire"], ["Chapeau pointu", "Masque de carnaval"], ["Photomaton", "Selfie"]
+        ["Noël", "Nouvel An"], ["Mariage", "Fiançailles"], ["Halloween", "Carnaval"], ["Gâteau d'anniversaire", "Pièce montée"], ["Sapin de Noël", "Crèche"],
+        ["Bal", "Boum"], ["Kermesse", "Brocante"], ["Colonie de vacances", "Classe verte"], ["Chasse aux œufs", "Chasse au trésor"], ["Défilé", "Manifestation"],
+        ["Chandeleur", "Mardi gras"], ["Soirée pyjama", "Soirée déguisée"], ["Piñata", "Pêche aux canards"], ["Fête de la musique", "14 Juillet"], ["Enterrement de vie de jeune fille", "Baby shower"],
+        ["Oktoberfest", "Carnaval de Rio"], ["Black Friday", "Soldes"], ["Saint-Patrick", "Halloween"], ["Crémaillère", "Anniversaire surprise"], ["Mariage", "Pacs"],
+        ["Gender reveal", "Baby shower"], ["Calendrier de l'Avent", "Chasse aux œufs"], ["Nouvel An chinois", "Nouvel An"], ["Feu de camp", "Barbecue"]
       ]
     },
     {
       "id": "personnages", "nom": "Personnages", "emoji": "🧙",
       "paires": [
         ["Sorcière", "Fée"], ["Vampire", "Loup-garou"], ["Fantôme", "Zombie"], ["Dragon", "Dinosaure"], ["Licorne", "Pégase"],
-        ["Pirate", "Viking"], ["Chevalier", "Mousquetaire"], ["Princesse", "Reine"], ["Roi", "Empereur"], ["Ogre", "Géant"],
-        ["Lutin", "Elfe"], ["Nain", "Gnome"], ["Robot", "Extraterrestre"], ["Super-héros", "Super-vilain"], ["Ninja", "Samouraï"],
-        ["Cowboy", "Shérif"], ["Momie", "Squelette"], ["Père Noël", "Lapin de Pâques"], ["Petit Chaperon rouge", "Boucle d'or"], ["Cendrillon", "Blanche-Neige"],
+        ["Pirate", "Viking"], ["Chevalier", "Mousquetaire"], ["Ogre", "Géant"], ["Lutin", "Elfe"], ["Robot", "Extraterrestre"],
+        ["Ninja", "Samouraï"], ["Momie", "Squelette"], ["Père Noël", "Lapin de Pâques"], ["Petit Chaperon rouge", "Boucle d'or"], ["Cendrillon", "Blanche-Neige"],
         ["Peter Pan", "Pinocchio"], ["Harry Potter", "Merlin"], ["Batman", "Spider-Man"], ["Superman", "Captain America"], ["Mario", "Sonic"],
-        ["Mickey", "Bugs Bunny"], ["Astérix", "Obélix"], ["Schtroumpf", "Minion"], ["Shrek", "Hulk"], ["Dark Vador", "Voldemort"],
-        ["Sherlock Holmes", "Hercule Poirot"], ["Dracula", "Frankenstein"], ["Robin des Bois", "Zorro"], ["Ange", "Diable"], ["Génie de la lampe", "Fée marraine"],
-        ["Yéti", "Monstre du Loch Ness"], ["Tarzan", "Mowgli"], ["Sirène", "Triton"], ["Pikachu", "Rondoudou"], ["Tintin", "Spirou"],
-        ["Elsa", "Raiponce"], ["Simba", "Nemo"], ["Woody", "Buzz l'Éclair"], ["Luigi", "Wario"], ["Gargamel", "Capitaine Crochet"]
+        ["Mickey", "Bugs Bunny"], ["Schtroumpf", "Minion"], ["Shrek", "Hulk"], ["Dark Vador", "Voldemort"], ["Sherlock Holmes", "Hercule Poirot"],
+        ["Dracula", "Frankenstein"], ["Robin des Bois", "Zorro"], ["Ange", "Diable"], ["Génie de la lampe", "Fée marraine"], ["Yéti", "Monstre du Loch Ness"],
+        ["Tarzan", "Mowgli"], ["Pikachu", "Stitch"], ["Tintin", "Astérix"], ["Elsa", "Raiponce"], ["Gargamel", "Capitaine Crochet"],
+        ["Iron Man", "Batman"], ["Gandalf", "Dumbledore"], ["Indiana Jones", "Lara Croft"], ["Jack Sparrow", "Capitaine Crochet"], ["Deadpool", "Spider-Man"],
+        ["Thor", "Hercule"], ["Le Grinch", "Picsou"], ["Chucky", "Annabelle"], ["Le Joker", "Pennywise"], ["Wonder Woman", "Catwoman"],
+        ["Hermione Granger", "Mercredi Addams"], ["Wolverine", "Hulk"], ["Thanos", "Dark Vador"], ["James Bond", "Ethan Hunt"], ["Yoda", "Gollum"]
       ]
     },
     {
       "id": "ecrans", "nom": "Écrans et culture", "emoji": "🎬",
       "paires": [
-        ["Film", "Série"], ["Dessin animé", "Film d'animation"], ["Netflix", "YouTube"], ["Comédie", "Film d'horreur"], ["Oscars", "Festival de Cannes"],
-        ["Titanic", "Avatar"], ["Star Wars", "Star Trek"], ["Jurassic Park", "King Kong"], ["Disney", "Pixar"], ["Télévision", "Radio"],
-        ["Téléréalité", "Jeu télévisé"], ["Journal télévisé", "Bulletin météo"], ["Influenceur", "Célébrité"], ["Bande-annonce", "Publicité"], ["Le Roi lion", "Le Livre de la jungle"],
-        ["Harry Potter", "Le Seigneur des anneaux"], ["Toy Story", "Cars"], ["La Reine des neiges", "Vaiana"], ["Popcorn", "Esquimau"], ["Réalisateur", "Producteur"],
-        ["Western", "Film de science-fiction"], ["Documentaire", "Reportage"], ["Générique", "Clap de fin"], ["Héros", "Méchant"], ["Sous-titres", "Doublage"]
+        ["Film", "Série"], ["Netflix", "Disney+"], ["Oscars", "Festival de Cannes"], ["Titanic", "Avatar"], ["Star Wars", "Star Trek"],
+        ["Jurassic Park", "King Kong"], ["Disney", "Pixar"], ["Bande-annonce", "Publicité"], ["Le Roi lion", "Le Livre de la jungle"], ["Harry Potter", "Le Seigneur des anneaux"],
+        ["Toy Story", "Cars"], ["La Reine des neiges", "Vaiana"], ["Sous-titres", "Doublage"], ["Friends", "How I Met Your Mother"], ["Stranger Things", "Mercredi"],
+        ["Game of Thrones", "House of the Dragon"], ["La Casa de papel", "Lupin"], ["Breaking Bad", "Narcos"], ["Squid Game", "Hunger Games"], ["Matrix", "Inception"],
+        ["Fast and Furious", "Taxi"], ["Les Bronzés", "Les Visiteurs"], ["Bienvenue chez les Ch'tis", "Intouchables"], ["Astérix Mission Cléopâtre", "OSS 117"], ["Kaamelott", "Game of Thrones"],
+        ["Le Parrain", "Scarface"], ["Marvel", "DC Comics"], ["Avengers", "Justice League"], ["Twilight", "Vampire Diaries"], ["Grey's Anatomy", "Dr House"],
+        ["The Office", "Brooklyn Nine-Nine"], ["Barbie", "Oppenheimer"], ["Dune", "Star Wars"], ["Spider-Man", "Venom"], ["Retour vers le futur", "Interstellar"],
+        ["Pirates des Caraïbes", "Indiana Jones"], ["Rocky", "Creed"], ["Les Simpson", "South Park"], ["Le Seigneur des anneaux", "Le Hobbit"], ["E.T.", "Les Goonies"],
+        ["Mission impossible", "James Bond"], ["The Walking Dead", "The Last of Us"], ["Sherlock", "Lupin"], ["Peaky Blinders", "Le Parrain"], ["Joker", "Batman"]
       ]
     },
     {
       "id": "technologie", "nom": "Technologie", "emoji": "📱",
       "paires": [
-        ["Téléphone", "Tablette"], ["Ordinateur", "Machine à écrire"], ["Clavier", "Souris"], ["Wi-Fi", "Bluetooth"], ["SMS", "E-mail"],
-        ["Instagram", "TikTok"], ["WhatsApp", "Snapchat"], ["Google", "Wikipédia"], ["Chargeur", "Batterie"], ["Clé USB", "Disque dur"],
-        ["Drone", "Avion télécommandé"], ["Application", "Site web"], ["Mot de passe", "Code PIN"], ["Virus", "Bug"], ["Écran", "Projecteur"],
-        ["GPS", "Boussole"], ["Télécommande", "Manette"], ["PlayStation", "Xbox"], ["Réalité virtuelle", "Hologramme"], ["Émoji", "Sticker"],
-        ["Podcast", "Émission de radio"], ["Satellite", "Antenne"], ["Talkie-walkie", "Téléphone fixe"], ["Robot aspirateur", "Robot tondeuse"], ["Selfie", "Capture d'écran"],
-        ["Intelligence artificielle", "Assistant vocal"], ["Imprimante 3D", "Scanner"], ["Montre connectée", "Bracelet fitness"], ["Lampe de poche", "Laser"], ["Code-barres", "QR code"]
+        ["Téléphone", "Tablette"], ["Wi-Fi", "Bluetooth"], ["SMS", "E-mail"], ["Instagram", "TikTok"], ["WhatsApp", "Snapchat"],
+        ["Google", "Wikipédia"], ["Clé USB", "Disque dur"], ["Mot de passe", "Code PIN"], ["Virus", "Bug"], ["PlayStation", "Xbox"],
+        ["Réalité virtuelle", "Hologramme"], ["Émoji", "Sticker"], ["Podcast", "Émission de radio"], ["Selfie", "Capture d'écran"], ["Intelligence artificielle", "Assistant vocal"],
+        ["Code-barres", "QR code"], ["iPhone", "Samsung"], ["ChatGPT", "Google"], ["Siri", "Alexa"], ["Mac", "PC"],
+        ["AirPods", "Casque Bluetooth"], ["Cloud", "Clé USB"], ["Montre connectée", "Bracelet de sport"], ["Drone", "Hélicoptère télécommandé"], ["Windows", "Linux"]
       ]
     },
     {
       "id": "jeux", "nom": "Jeux et jouets", "emoji": "🧸",
       "paires": [
-        ["Échecs", "Dames"], ["Puzzle", "Lego"], ["Poupée", "Peluche"], ["Toupie", "Yo-yo"], ["Cerf-volant", "Avion en papier"],
-        ["Billes", "Dés"], ["Jeu de cartes", "Jeu de société"], ["Monopoly", "Cluedo"], ["Cache-cache", "Chat perché"], ["Marelle", "Corde à sauter"],
-        ["Toboggan", "Balançoire"], ["Château de sable", "Bonhomme de neige"], ["Pâte à modeler", "Slime"], ["Pistolet à eau", "Bombe à eau"], ["Playmobil", "Petites voitures"],
-        ["Rubik's Cube", "Casse-tête"], ["Tetris", "Pac-Man"], ["Minecraft", "Fortnite"], ["Cartes Pokémon", "Images Panini"], ["Loto", "Bingo"],
-        ["Domino", "Mikado"], ["Bataille navale", "Puissance 4"], ["Jenga", "Kapla"], ["Manège", "Grande roue"], ["Montagnes russes", "Train fantôme"],
-        ["Auto-tamponneuse", "Kart"], ["Ballon sauteur", "Pogo stick"], ["Bulles de savon", "Ballon gonflable"], ["Uno", "Bataille"], ["Mario Kart", "Rocket League"],
-        ["Pictionary", "Mime"], ["Twister", "Chaises musicales"], ["Train électrique", "Circuit de voitures"], ["Dînette", "Marchande"], ["Déguisement de pirate", "Déguisement de chevalier"]
+        ["Échecs", "Dames"], ["Poupée", "Peluche"], ["Toupie", "Yo-yo"], ["Cerf-volant", "Avion en papier"], ["Monopoly", "Cluedo"],
+        ["Cache-cache", "Chat perché"], ["Toboggan", "Balançoire"], ["Château de sable", "Bonhomme de neige"], ["Pâte à modeler", "Slime"], ["Pistolet à eau", "Bombe à eau"],
+        ["Playmobil", "Lego"], ["Tetris", "Pac-Man"], ["Minecraft", "Fortnite"], ["Cartes Pokémon", "Images Panini"], ["Bataille navale", "Puissance 4"],
+        ["Jenga", "Kapla"], ["Manège", "Grande roue"], ["Montagnes russes", "Train fantôme"], ["Auto-tamponneuse", "Kart"], ["Uno", "Dobble"],
+        ["Mario Kart", "Rocket League"], ["Pictionary", "Time's Up"], ["Twister", "Chaises musicales"], ["Loup-garou", "Undercover"], ["Dixit", "Codenames"],
+        ["Catan", "Monopoly"], ["Trivial Pursuit", "Qui est-ce ?"], ["Scrabble", "Boggle"], ["Jungle Speed", "Dobble"], ["Tamagotchi", "Furby"],
+        ["Beyblade", "Toupie"], ["Barbie", "Polly Pocket"], ["Action ou vérité", "Je n'ai jamais"], ["Mille Bornes", "Uno"], ["Escape game", "Murder party"]
       ]
     },
     {
       "id": "objets", "nom": "Bricolage et objets", "emoji": "🔨",
       "paires": [
-        ["Marteau", "Tournevis"], ["Scie", "Hache"], ["Clou", "Vis"], ["Pelle", "Râteau"], ["Arrosoir", "Tuyau d'arrosage"],
-        ["Échelle", "Escabeau"], ["Brouette", "Chariot"], ["Aiguille", "Épingle"], ["Bouton", "Fermeture éclair"], ["Bobine de fil", "Pelote de laine"],
-        ["Corde", "Chaîne"], ["Allumette", "Briquet"], ["Sablier", "Chronomètre"], ["Lettre", "Carte postale"], ["Timbre", "Enveloppe"],
-        ["Journal", "Magazine"], ["Livre", "Album photo"], ["Carte", "Globe"], ["Drapeau", "Blason"], ["Bouteille à la mer", "Pigeon voyageur"],
-        ["Pièce", "Billet"], ["Trésor", "Coffre-fort"], ["Médaille", "Coupe"], ["Ticket de caisse", "Facture"], ["Loupe", "Jumelles"],
-        ["Télescope", "Microscope"], ["Aimant", "Boussole"], ["Tondeuse", "Débroussailleuse"], ["Perceuse", "Ponceuse"], ["Pinceau", "Bombe de peinture"],
-        ["Ficelle", "Élastique"], ["Ballon d'hélium", "Bulle"], ["Canne", "Parapluie"], ["Ventouse", "Pince"], ["Cadre photo", "Tableau"]
+        ["Marteau", "Tournevis"], ["Scie", "Hache"], ["Clou", "Vis"], ["Échelle", "Escabeau"], ["Aiguille", "Épingle"],
+        ["Bouton", "Fermeture éclair"], ["Allumette", "Briquet"], ["Sablier", "Chronomètre"], ["Lettre", "Carte postale"], ["Journal", "Magazine"],
+        ["Carte", "Globe"], ["Bouteille à la mer", "Pigeon voyageur"], ["Pièce", "Billet"], ["Médaille", "Coupe"], ["Loupe", "Jumelles"],
+        ["Télescope", "Microscope"], ["Pinceau", "Bombe de peinture"], ["Canne", "Parapluie"], ["Cadre photo", "Tableau"], ["Bougie parfumée", "Encens"],
+        ["Carte bancaire", "Chèque"], ["Clé", "Badge"], ["Lampe frontale", "Lampe torche"], ["Couteau suisse", "Boîte à outils"], ["Polaroid", "Appareil jetable"]
       ]
     },
     {
       "id": "monde", "nom": "Autour du monde", "emoji": "🌍",
       "paires": [
-        ["France", "Belgique"], ["Paris", "Londres"], ["Italie", "Espagne"], ["Japon", "Chine"], ["Brésil", "Argentine"],
+        ["France", "Belgique"], ["Paris", "Londres"], ["Italie", "Espagne"], ["Japon", "Corée du Sud"], ["Brésil", "Argentine"],
         ["États-Unis", "Canada"], ["Égypte", "Maroc"], ["Australie", "Nouvelle-Zélande"], ["Allemagne", "Autriche"], ["Suisse", "Monaco"],
-        ["Inde", "Thaïlande"], ["Mexique", "Pérou"], ["Grèce", "Croatie"], ["Afrique", "Asie"], ["Europe", "Amérique"],
-        ["New York", "Las Vegas"], ["Rome", "Athènes"], ["Venise", "Amsterdam"], ["Marseille", "Nice"], ["Lyon", "Bordeaux"],
-        ["Tour Eiffel", "Big Ben"], ["Statue de la Liberté", "Christ rédempteur"], ["Pyramides", "Colisée"], ["Muraille de Chine", "Mur de Berlin"], ["Mont Blanc", "Everest"],
-        ["Seine", "Tamise"], ["Amazonie", "Sahara"], ["Pôle Nord", "Antarctique"], ["Corse", "Bretagne"], ["Hawaï", "Tahiti"],
-        ["Disneyland", "Parc Astérix"], ["Arc de triomphe", "Notre-Dame"], ["Portugal", "Irlande"], ["Islande", "Norvège"], ["Hollywood", "Bollywood"]
+        ["Inde", "Thaïlande"], ["Mexique", "Pérou"], ["Grèce", "Croatie"], ["New York", "Las Vegas"], ["Rome", "Athènes"],
+        ["Venise", "Amsterdam"], ["Marseille", "Nice"], ["Lyon", "Bordeaux"], ["Tour Eiffel", "Big Ben"], ["Statue de la Liberté", "Christ rédempteur"],
+        ["Pyramides", "Colisée"], ["Muraille de Chine", "Mur de Berlin"], ["Mont Blanc", "Everest"], ["Pôle Nord", "Antarctique"], ["Corse", "Bretagne"],
+        ["Hawaï", "Tahiti"], ["Disneyland", "Parc Astérix"], ["Arc de triomphe", "Notre-Dame"], ["Islande", "Norvège"], ["Hollywood", "Bollywood"],
+        ["Tokyo", "Séoul"], ["Los Angeles", "Miami"], ["Barcelone", "Madrid"], ["Maldives", "Bali"], ["Machu Picchu", "Angkor"],
+        ["Taj Mahal", "Alhambra"], ["Mont-Saint-Michel", "Château de Versailles"], ["Sydney", "Rio de Janeiro"], ["Écosse", "Irlande"], ["Québec", "Belgique"],
+        ["Amazone", "Nil"], ["Grand Canyon", "Gorges du Verdon"], ["Dubaï", "Las Vegas"], ["Laponie", "Groenland"], ["Côte d'Azur", "Côte basque"],
+        ["Chutes du Niagara", "Chutes Victoria"], ["Sahara", "Gobi"], ["Londres", "Dublin"], ["Saint-Tropez", "Monaco"], ["Times Square", "Champs-Élysées"]
       ]
     },
     {
       "id": "vie", "nom": "La vie", "emoji": "💛",
       "paires": [
-        ["Amour", "Amitié"], ["Mensonge", "Secret"], ["Joie", "Fierté"], ["Peur", "Stress"], ["Jalousie", "Envie"],
-        ["Argent", "Or"], ["Matin", "Soir"], ["Lundi", "Vendredi"], ["Passé", "Futur"], ["Paradis", "Enfer"],
-        ["Magie", "Miracle"], ["Chance", "Hasard"], ["Voisin", "Colocataire"], ["Frère", "Cousin"], ["Parrain", "Tonton"],
-        ["Grand-mère", "Nounou"], ["Ami", "Camarade"], ["Rumeur", "Commérage"], ["Bébé", "Enfant"], ["Mariage", "Divorce"],
-        ["Promesse", "Pari"], ["Blague", "Devinette"], ["Excuse", "Pardon"], ["Ennui", "Fatigue"], ["Gourmandise", "Paresse"],
-        ["Courage", "Patience"], ["Victoire", "Défaite"], ["Premier rendez-vous", "Coup de foudre"], ["Anniversaire de mariage", "Saint-Valentin"], ["Déménagement", "Voyage"],
-        ["Animal de compagnie", "Doudou"], ["Argent de poche", "Tirelire"], ["Bisou magique", "Pansement"], ["Petit-déjeuner", "Goûter"], ["Grasse matinée", "Sieste"]
+        ["Amour", "Amitié"], ["Mensonge", "Secret"], ["Jalousie", "Envie"], ["Paradis", "Enfer"], ["Magie", "Miracle"],
+        ["Voisin", "Colocataire"], ["Parrain", "Tonton"], ["Grand-mère", "Nounou"], ["Promesse", "Pari"], ["Blague", "Devinette"],
+        ["Gourmandise", "Paresse"], ["Premier rendez-vous", "Coup de foudre"], ["Petit-déjeuner", "Goûter"], ["Grasse matinée", "Sieste"], ["Ex", "Crush"],
+        ["Ghosting", "Râteau"], ["Tinder", "Meetic"], ["Rupture", "Divorce"], ["Belle-mère", "Belle-sœur"], ["Procrastination", "Flemme"],
+        ["Meilleur ami", "Âme sœur"], ["Déménagement", "Crémaillère"], ["Première fois", "Premier baiser"], ["Bouc émissaire", "Chouchou"], ["Fête de famille", "Repas de Noël"]
+      ]
+    },
+    {
+      "id": "dessins-animes", "nom": "Dessins animés", "emoji": "📺",
+      "paires": [
+        ["Les Simpson", "Les Griffin"], ["Bob l'éponge", "Patrick l'étoile de mer"], ["Pokémon", "Digimon"], ["Dragon Ball Z", "Les Chevaliers du Zodiaque"], ["One Piece", "Naruto"],
+        ["Scooby-Doo", "Inspecteur Gadget"], ["Tom et Jerry", "Bip Bip et Coyote"], ["Totally Spies", "Winx"], ["Pat'Patrouille", "Peppa Pig"], ["Barbapapa", "Les Bisounours"],
+        ["Oggy et les Cafards", "Zig et Sharko"], ["Code Lyoko", "Kim Possible"], ["Miraculous", "Sailor Moon"], ["Shrek", "L'Âge de glace"], ["Rémy de Ratatouille", "Stuart Little"],
+        ["Aladdin", "Ali Baba"], ["Mulan", "Pocahontas"], ["La Belle et la Bête", "Le Bossu de Notre-Dame"], ["Madagascar", "Zootopie"], ["Coco", "Encanto"],
+        ["Là-haut", "Wall-E"], ["Ursula", "Cruella"], ["Maléfique", "La Reine de Blanche-Neige"], ["Gaston", "Jafar"], ["Garfield", "Grosminet"],
+        ["Les Pingouins de Madagascar", "Les Lapins Crétins"], ["Caillou", "Petit Ours Brun"], ["Trotro", "T'choupi"], ["Les Indestructibles", "Les 4 Fantastiques"], ["Hercule", "Tarzan"],
+        ["Kung Fu Panda", "Le Chat Potté"], ["Les Minions", "Les Lapins Crétins"], ["Bambi", "Le Roi lion"], ["Dora l'exploratrice", "Diego"], ["Ben 10", "Danny Fantôme"]
+      ]
+    },
+    {
+      "id": "jeux-video", "nom": "Jeux vidéo", "emoji": "🎮",
+      "paires": [
+        ["Zelda", "Skyrim"], ["Call of Duty", "Battlefield"], ["FIFA", "PES"], ["GTA", "Red Dead Redemption"], ["Among Us", "Fall Guys"],
+        ["League of Legends", "World of Warcraft"], ["Pokémon", "Yu-Gi-Oh!"], ["Animal Crossing", "Les Sims"], ["Super Smash Bros", "Mario Kart"], ["Clash of Clans", "Clash Royale"],
+        ["Candy Crush", "Subway Surfers"], ["Angry Birds", "Flappy Bird"], ["Roblox", "Minecraft"], ["Nintendo Switch", "Game Boy"], ["Donkey Kong", "King Kong"],
+        ["Crash Bandicoot", "Spyro"], ["Wii Sports", "Just Dance"], ["Assassin's Creed", "Prince of Persia"], ["The Last of Us", "Resident Evil"], ["Valorant", "Counter-Strike"],
+        ["Pong", "Snake"], ["Princesse Peach", "Princesse Zelda"], ["Bowser", "Ganon"], ["Steve", "Creeper"], ["Kirby", "Yoshi"],
+        ["Rayman", "Sonic"], ["Elden Ring", "Dark Souls"], ["Sims", "Second Life"], ["Fortnite", "Apex Legends"], ["Pac-Man", "Space Invaders"],
+        ["Tetris", "Candy Crush"], ["Lara Croft", "Nathan Drake"]
+      ]
+    },
+    {
+      "id": "internet", "nom": "Internet et réseaux", "emoji": "💬",
+      "paires": [
+        ["YouTube", "Twitch"], ["Facebook", "Twitter"], ["LinkedIn", "Indeed"], ["Discord", "Skype"], ["BeReal", "Story Instagram"],
+        ["Pinterest", "Tumblr"], ["Reddit", "Jeuxvideo.com"], ["Leboncoin", "Vinted"], ["Uber Eats", "Deliveroo"], ["Google Maps", "Waze"],
+        ["Like", "Retweet"], ["Story", "Live"], ["Hashtag", "Mention"], ["Spam", "Arnaque par SMS"], ["Fake news", "Théorie du complot"],
+        ["Mème", "GIF"], ["Bitcoin", "NFT"], ["Dark web", "Deep web"], ["Unboxing", "Tuto"], ["Influenceur", "Youtubeur"],
+        ["Mode avion", "Ne pas déranger"], ["Commentaire", "Message privé"], ["Abonné", "Ami Facebook"], ["Bad buzz", "Clash"], ["Vlog", "Podcast"],
+        ["Snapchat", "BeReal"], ["Wikipédia", "ChatGPT"], ["Netflix", "YouTube"], ["Filtre", "Photoshop"], ["Trend TikTok", "Challenge"]
+      ]
+    },
+    {
+      "id": "tele", "nom": "Télé et téléréalité", "emoji": "📡",
+      "paires": [
+        ["Koh-Lanta", "Pékin Express"], ["Les Marseillais", "Les Anges de la téléréalité"], ["Star Academy", "The Voice"], ["Qui veut gagner des millions ?", "Le Maillon faible"], ["Fort Boyard", "Intervilles"],
+        ["Top Chef", "Le Meilleur Pâtissier"], ["L'amour est dans le pré", "Mariés au premier regard"], ["Secret Story", "Loft Story"], ["Questions pour un champion", "Des chiffres et des lettres"], ["N'oubliez pas les paroles", "Les 12 Coups de midi"],
+        ["Plus belle la vie", "Demain nous appartient"], ["Cauchemar en cuisine", "Un dîner presque parfait"], ["Zone interdite", "Envoyé spécial"], ["Touche pas à mon poste", "Quotidien"], ["Eurovision", "Miss France"],
+        ["Danse avec les stars", "Incroyable talent"], ["Le Bachelor", "La Villa des cœurs brisés"], ["Les Feux de l'amour", "Amour, gloire et beauté"], ["Téléshopping", "Publicité"], ["Journal de 20 h", "Bulletin météo"],
+        ["Masterchef", "Top Chef"], ["Pékin Express", "Rendez-vous en terre inconnue"], ["La Roue de la fortune", "Le Juste Prix"]
+      ]
+    },
+    {
+      "id": "celebrites", "nom": "Célébrités", "emoji": "⭐",
+      "paires": [
+        ["Aya Nakamura", "Angèle"], ["Jul", "Ninho"], ["Orelsan", "Stromae"], ["Beyoncé", "Rihanna"], ["Taylor Swift", "Ariana Grande"],
+        ["Michael Jackson", "Elvis Presley"], ["Daft Punk", "David Guetta"], ["Céline Dion", "Mylène Farmer"], ["Johnny Hallyday", "Eddy Mitchell"], ["PNL", "Damso"],
+        ["Booba", "Kaaris"], ["Eminem", "50 Cent"], ["Drake", "Kanye West"], ["Lady Gaga", "Madonna"], ["Justin Bieber", "One Direction"],
+        ["Les Beatles", "Les Rolling Stones"], ["Queen", "ABBA"], ["Édith Piaf", "Dalida"], ["Gims", "Soprano"], ["Kylian Mbappé", "Zinédine Zidane"],
+        ["Squeezie", "Cyprien"], ["Inoxtag", "McFly et Carlito"], ["Kim Kardashian", "Paris Hilton"], ["Elon Musk", "Jeff Bezos"], ["Bill Gates", "Steve Jobs"],
+        ["Cyril Hanouna", "Nagui"], ["Omar Sy", "Jamel Debbouze"], ["Kev Adams", "Ahmed Sylla"], ["Leonardo DiCaprio", "Brad Pitt"], ["Marilyn Monroe", "Brigitte Bardot"],
+        ["Louis de Funès", "Bourvil"], ["Charlie Chaplin", "Mr Bean"], ["Barack Obama", "John F. Kennedy"], ["Thomas Pesquet", "Neil Armstrong"], ["Teddy Riner", "Tony Parker"],
+        ["Norman", "Kev Adams"], ["Zendaya", "Tom Holland"], ["Shakira", "Jennifer Lopez"]
+      ]
+    },
+    {
+      "id": "histoire", "nom": "Histoire", "emoji": "🏛️",
+      "paires": [
+        ["Napoléon", "Louis XIV"], ["Jules César", "Alexandre le Grand"], ["Jeanne d'Arc", "Vercingétorix"], ["Cléopâtre", "Néfertiti"], ["Marie-Antoinette", "Joséphine de Beauharnais"],
+        ["Charles de Gaulle", "Jean Moulin"], ["Révolution française", "Mai 68"], ["Première Guerre mondiale", "Seconde Guerre mondiale"], ["Moyen Âge", "Antiquité"], ["Gladiateur", "Samouraï"],
+        ["Vikings", "Gaulois"], ["Pharaon", "Empereur romain"], ["Christophe Colomb", "Marco Polo"], ["Martin Luther King", "Nelson Mandela"], ["Abraham Lincoln", "George Washington"],
+        ["Cro-Magnon", "Néandertal"], ["Henri IV", "François Ier"], ["Robespierre", "Danton"], ["Charlemagne", "Clovis"], ["Toutânkhamon", "Ramsès II"],
+        ["Attila", "Gengis Khan"], ["Guerre de Cent Ans", "Guerre de Troie"], ["Chevalier", "Templier"], ["Spartiate", "Gladiateur"], ["Prise de la Bastille", "Chute du mur de Berlin"]
+      ]
+    },
+    {
+      "id": "mythes", "nom": "Mythes et légendes", "emoji": "🐉",
+      "paires": [
+        ["Zeus", "Odin"], ["Hercule", "Achille"], ["Méduse", "Cyclope"], ["Minotaure", "Centaure"], ["Atlantide", "Eldorado"],
+        ["Excalibur", "Marteau de Thor"], ["Roi Arthur", "Robin des Bois"], ["Boîte de Pandore", "Cheval de Troie"], ["Icare", "Prométhée"], ["Poséidon", "Neptune"],
+        ["Anubis", "Hadès"], ["Phénix", "Griffon"], ["Kraken", "Léviathan"], ["Golem", "Frankenstein"], ["Père Fouettard", "Croque-mitaine"],
+        ["Petite souris", "Marchand de sable"], ["Saint Graal", "Fontaine de jouvence"], ["Ulysse", "Jason"], ["Hydre", "Cerbère"], ["Aphrodite", "Athéna"],
+        ["Bigfoot", "Yéti"], ["Dame blanche", "Fantôme de l'Opéra"], ["Sphinx", "Griffon"], ["Loki", "Hermès"]
+      ]
+    },
+    {
+      "id": "sciences", "nom": "Sciences", "emoji": "🔬",
+      "paires": [
+        ["Einstein", "Newton"], ["Marie Curie", "Louis Pasteur"], ["Atome", "Molécule"], ["Trou noir", "Supernova"], ["Mars", "Vénus"],
+        ["Jupiter", "Saturne"], ["ADN", "Chromosome"], ["Virus", "Bactérie"], ["Vaccin", "Antibiotique"], ["Gravité", "Magnétisme"],
+        ["Dinosaure", "Mammouth"], ["T-Rex", "Vélociraptor"], ["Laboratoire", "Observatoire"], ["Oxygène", "Hydrogène"], ["Or", "Diamant"],
+        ["Galilée", "Copernic"], ["Station spatiale", "Télescope Hubble"], ["Fossile", "Momie"], ["Éclipse", "Pleine lune"], ["Big Bang", "Fin du monde"],
+        ["Clonage", "OGM"], ["Darwin", "Mendel"]
+      ]
+    },
+    {
+      "id": "livres", "nom": "Livres et BD", "emoji": "📚",
+      "paires": [
+        ["Harry Potter", "Percy Jackson"], ["Le Petit Prince", "Alice au pays des merveilles"], ["Les Misérables", "Notre-Dame de Paris"], ["Roméo et Juliette", "Tristan et Iseult"], ["Les Trois Mousquetaires", "Le Comte de Monte-Cristo"],
+        ["Astérix", "Lucky Luke"], ["Lucky Luke", "Gaston Lagaffe"], ["Titeuf", "Le Petit Nicolas"], ["Boule et Bill", "Cédric"], ["Death Note", "L'Attaque des Titans"],
+        ["Vingt mille lieues sous les mers", "Le Tour du monde en 80 jours"], ["Les Fables de La Fontaine", "Les Contes de Perrault"], ["Molière", "Shakespeare"], ["Victor Hugo", "Émile Zola"], ["Où est Charlie ?", "Livre dont vous êtes le héros"],
+        ["Agatha Christie", "Stephen King"], ["Le Journal de Bridget Jones", "Le Diable s'habille en Prada"], ["Dragon Ball", "One Piece"], ["Les Schtroumpfs", "Les Bidochon"], ["Bescherelle", "Larousse"],
+        ["Mangas", "Comics"], ["Blake et Mortimer", "Tintin"]
+      ]
+    },
+    {
+      "id": "marques", "nom": "Marques", "emoji": "🛍️",
+      "paires": [
+        ["Coca-Cola", "Pepsi"], ["McDonald's", "Burger King"], ["KFC", "Quick"], ["Nike", "Adidas"], ["Apple", "Samsung"],
+        ["Amazon", "AliExpress"], ["IKEA", "Conforama"], ["Ferrari", "Lamborghini"], ["Peugeot", "Renault"], ["Nutella", "Kinder"],
+        ["Haribo", "Carambar"], ["Starbucks", "Dunkin' Donuts"], ["Decathlon", "Intersport"], ["Zara", "H&M"], ["Primark", "Shein"],
+        ["Converse", "Vans"], ["Rolex", "Swatch"], ["Louis Vuitton", "Gucci"], ["Chanel", "Dior"], ["Carrefour", "Leclerc"],
+        ["Lidl", "Aldi"], ["SNCF", "RATP"], ["Evian", "Cristaline"], ["Bic", "Stabilo"], ["Tesla", "Porsche"],
+        ["Air France", "Ryanair"], ["Netflix", "Amazon Prime"], ["Lacoste", "Ralph Lauren"], ["Monoprix", "Franprix"]
+      ]
+    },
+    {
+      "id": "expressions", "nom": "Expressions et memes", "emoji": "😂",
+      "paires": [
+        ["Poisson d'avril", "Canular"], ["Avoir le cafard", "Avoir le bourdon"], ["Tomber dans les pommes", "Tomber des nues"], ["Poser un lapin", "Faire faux bond"], ["Casser les pieds", "Prendre la tête"],
+        ["Être dans la lune", "Avoir la tête dans les nuages"], ["Cringe", "Malaise"], ["Flex", "Frime"], ["Ghoster", "Poser un lapin"], ["Seum", "Rage"],
+        ["Chiller", "Glander"], ["Crush", "Coup de cœur"], ["LOL", "MDR"], ["Grumpy Cat", "Doge"], ["Rickroll", "Nyan Cat"],
+        ["Avoir la flemme", "Avoir la dalle"], ["Coûter un bras", "Coûter les yeux de la tête"], ["Donner sa langue au chat", "Jeter l'éponge"], ["Pleuvoir des cordes", "Il fait un froid de canard"], ["Faire la grasse mat'", "Faire le pont"],
+        ["Avoir un poil dans la main", "Avoir les yeux plus gros que le ventre"], ["Le chat de Schrödinger", "L'œuf ou la poule"], ["Tchip", "Soupir"], ["Ok boomer", "C'était mieux avant"]
       ]
     }
   ]
